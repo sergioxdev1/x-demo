@@ -10,6 +10,8 @@
 
 Built with React, TypeScript and Vite. Initial working release: **0.1.0**.
 
+Try the app: **[x-demo.pixcomp.com](https://x-demo.pixcomp.com/)**.
+
 ![X Demo presentation editor](docs/images/editor.png)
 
 ## Getting started
@@ -137,6 +139,8 @@ X Demo is part of **Pixcomp Open Suite**, a project to make free, open-source ap
 **Tus ideas, en escena.** X Demo es un editor de presentaciones instalable para trabajar online y offline. Su interfaz en español combina una cinta de herramientas, lienzo de diapositivas, biblioteca local y notas del presentador. Sigue la línea de [X Note](https://github.com/sergioxdev1/x-note), con identidad propia fiusha/naranja.
 
 Desarrollado con React, TypeScript y Vite. Primera versión funcional: **0.1.0**.
+
+Prueba la app: **[x-demo.pixcomp.com](https://x-demo.pixcomp.com/)**.
 
 ### Empezar
 
