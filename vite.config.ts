@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'prompt',
-      includeAssets: ['x-demo-logo.png', 'x-demo-apple.png', 'pixcomp.svg'],
+      includeAssets: ['x-demo.svg', 'x-demo-apple.png', 'pixcomp.svg'],
       manifest: {
         id: './',
         name: 'X Demo',
