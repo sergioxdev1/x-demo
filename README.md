@@ -6,8 +6,7 @@
   <img src="docs/images/x-demo.png" alt="X Demo" width="290">
 </p>
 
-**Your ideas, on stage.** X Demo is an installable presentation editor that works online and offline. Its Spanish interface combines an office-style ribbon, a slide canvas, a local library and presenter notes. It follows the same approach as [X Note](https://github.com/sergioxdev1/x-note), with its own fuchsia and orange identity.
-
+**Your ideas, on stage.** X Demo is an installable presentation editor that works online and offline. Its Spanish interface combines an office-style ribbon, a slide canvas, a local library and presenter notes.
 Built with React, TypeScript and Vite. Initial working release: **0.1.0**.
 
 Try the app: **[x-demo.pixcomp.com](https://x-demo.pixcomp.com/)**.
@@ -140,7 +139,7 @@ X Demo, [X Grid](https://github.com/sergioxdev1/x-grid) and [X Note](https://git
   <img src="docs/images/x-demo.png" alt="X Demo" width="290">
 </p>
 
-**Tus ideas, en escena.** X Demo es un editor de presentaciones instalable para trabajar online y offline. Su interfaz en español combina una cinta de herramientas, lienzo de diapositivas, biblioteca local y notas del presentador. Sigue la línea de [X Note](https://github.com/sergioxdev1/x-note), con identidad propia fiusha/naranja.
+**Tus ideas, en escena.** X Demo es un editor de presentaciones instalable para trabajar online y offline. Su interfaz en español combina una cinta de herramientas, lienzo de diapositivas, biblioteca local y notas del presentador.
 
 Desarrollado con React, TypeScript y Vite. Primera versión funcional: **0.1.0**.
 
