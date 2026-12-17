@@ -488,6 +488,22 @@ label select {
   color: #ad96aa;
   text-decoration: none;
 }
+.pixcomp-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px 0 calc(2px + env(safe-area-inset-bottom));
+  color: #626776;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.pixcomp-credit img {
+  box-sizing: content-box;
+  padding-left: 6px;
+  border-left: 1px solid #a6aaba;
+}
 .workspace {
   flex: 1;
   min-width: 0;

@@ -603,6 +603,9 @@ export default function App() {
             >
               Código abierto · v0.1.0 ↗
             </a>
+            <footer className="pixcomp-credit">
+              Powered by <img src="./pixcomp.svg" alt="Pixcomp" width="80" height="19" />
+            </footer>
           </div>
         </aside>
         <main className="workspace">

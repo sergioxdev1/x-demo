@@ -122,7 +122,11 @@ Optional customization, rollout, training and support can be discussed with [Pix
 
 ## Pixcomp Open Suite
 
-X Demo is part of **Pixcomp Open Suite**, a project to make free, open-source apps available to everyone. Discover [X Note](https://github.com/sergioxdev1/x-note), the suite's installable offline word processor.
+X Demo, [X Grid](https://github.com/sergioxdev1/x-grid) and [X Note](https://github.com/sergioxdev1/x-note) are part of **Pixcomp Open Suite**, a project to make free, open-source apps available to everyone.
+
+<p align="center">
+  <img src="docs/images/pixcomp-open-suite.png" alt="Pixcomp Open Suite" width="360">
+</p>
 
 ---
 
@@ -250,4 +254,10 @@ Servicios opcionales de personalización, implementación, capacitación y sopor
 
 ### Pixcomp Open Suite
 
-X Demo forma parte de **Pixcomp Open Suite**, un proyecto para ofrecer aplicaciones gratuitas y de código abierto para todos. Conoce [X Note](https://github.com/sergioxdev1/x-note), el procesador de textos instalable y offline de la suite.
+X Demo, [X Grid](https://github.com/sergioxdev1/x-grid) y [X Note](https://github.com/sergioxdev1/x-note) forman parte de **Pixcomp Open Suite**, un proyecto para ofrecer aplicaciones gratuitas y de código abierto para todos.
+
+<p align="center">
+  <img src="docs/images/pixcomp-open-suite.png" alt="Pixcomp Open Suite" width="360">
+</p>
+
+---
