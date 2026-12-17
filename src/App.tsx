@@ -395,13 +395,13 @@ export default function App() {
         >
           <Menu size={22} />
         </button>
-        <div className="brand">
-          <img src="./x-demo-logo.png" alt="X Demo" />
-          <div>
-            <b>
+        <div className="brand suite-brand">
+          <img className="suite-brand__icon" src="./x-demo.svg" alt="" width="50" height="50" />
+          <div className="suite-brand__copy">
+            <b className="suite-brand__name">
               X Demo<span className="beta">BETA</span>
             </b>
-            <small>PIXCOMP OPEN SUITE</small>
+            <small className="suite-brand__caption">PIXCOMP OPEN SUITE</small>
           </div>
         </div>
         <div className="header-document">
@@ -603,8 +603,9 @@ export default function App() {
             >
               Código abierto · v0.1.0 ↗
             </a>
-            <footer className="pixcomp-credit">
-              Powered by <img src="./pixcomp.svg" alt="Pixcomp" width="80" height="19" />
+            <footer className="pixcomp-credit suite-credit">
+              <span>Powered by</span>
+              <img src="./pixcomp.svg" alt="Pixcomp" width="80" height="19" />
             </footer>
           </div>
         </aside>
@@ -1056,7 +1057,7 @@ export default function App() {
             </>
           ) : (
             <div className="empty-workspace">
-              <img src="./x-demo-logo.png" alt="X Demo" />
+              <img src="./x-demo.svg" alt="X Demo" />
               <span className="eyebrow">TUS IDEAS, EN ESCENA</span>
               <h1>
                 {library.ready
@@ -1243,7 +1244,7 @@ export default function App() {
       {modal === 'help' ? (
         <Modal title="Presenta desde cualquier lugar" close={() => setModal(null)}>
           <div className="help-brand">
-            <img src="./x-demo-logo.png" alt="X Demo" />
+            <img src="./x-demo.svg" alt="X Demo" />
             <div>
               <b>X Demo · v0.1.0</b>
               <p>Tus ideas en escena.</p>

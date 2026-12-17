@@ -112,7 +112,7 @@ tests/             Browser flows against production
 .github/workflows/ Quality checks
 ```
 
-The PPTX module loads on demand and is precached for offline use. The supplied original logo is kept in `public/x-demo-logo.png`. Installation icons are resized derivatives with safe padding.
+The PPTX module loads on demand and is precached for offline use. The supplied original artwork is kept in `public/x-demo-logo.png`. The app uses the text-free `public/x-demo.svg` alongside its name, with the same 50 × 50 px icon and 23 px name as X Note and X Grid. Installation icons are rendered from this SVG with safe padding.
 
 ## License and services
 
@@ -244,7 +244,7 @@ tests/             Pruebas de navegador sobre producción
 .github/workflows/ Verificaciones automáticas
 ```
 
-PPTX carga bajo demanda y se precarga para uso offline. El logo original se conserva en `public/x-demo-logo.png`; los iconos son derivados redimensionados con margen seguro.
+PPTX carga bajo demanda y se precarga para uso offline. El original se conserva en `public/x-demo-logo.png`. La app usa el icono sin texto `public/x-demo.svg` junto al nombre, con las mismas medidas que X Note y X Grid: icono de 50 × 50 px y nombre de 23 px. Los iconos de instalación se generan desde ese SVG con margen seguro.
 
 ### Licencia y servicios
 
